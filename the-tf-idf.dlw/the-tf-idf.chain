@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1684
+slug  : the-tf-idf
+seal  : cc9ea19487bb7ef74ced54a36e3305c33e7e11b99de97b79c980aa3538b6366a
+prev  : 373b6e59a0f457f9adb3b69cafc653883f9d07a7544d5ec67343c8c8a91b5901
+link  : b19dfa6c8316a70c1ab92780be428c6c103e4afd73a96262d228d485c41fef3b
+head  : 149f343f80d375e124a02d6d01cefe34cd198871de4e4c8b8922e67bdf22dc5a
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
